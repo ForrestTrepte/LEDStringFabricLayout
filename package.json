@@ -1,0 +1,5 @@
+{
+    "//": "No npm dependencies. This file exists so GitHub's dependency graph sees an npm manifest and GitHubSecurityAudit treats the repo as having nothing to scan.",
+    "name": "ledstringfabriclayout",
+    "private": true
+}
